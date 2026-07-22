@@ -26,21 +26,24 @@ https://www.levanrd.com/
 
 ## Current Builds
 
-- Leadfind Score: lead scoring project for evaluating and prioritizing prospects.
-- MegaMart: ecommerce storefront for browsing tech product categories and deals. Repository: https://github.com/Levanrd/MegaMart
+- Aquila: Nuxt and Laravel quote-to-invoice workflow platform for contractor teams.
+- Tech Care: Laravel and Inertia healthcare operations application for patient records, scheduling, messaging, and billing.
 
 ## Selected Projects
 
-- Cental: car rental website interface with a reservation-focused landing experience.
-- MegaMart: ecommerce storefront for tech products.
-- Y2DN: community organization website with storytelling navigation and involvement-focused calls to action.
-- Builder Max: construction services website with service pages, project galleries, contact flows, and quote-focused navigation.
+- Aquila: Nuxt and Laravel quote-to-invoice workflow platform for contractor teams.
+- Tech Care: Laravel and Inertia healthcare operations application.
+- RankForge: Laravel and Inertia AI SEO lead-generation content builder.
 - LifeSure: insurance provider website with life insurance, company, services, and contact pages.
-- Tech.Care: healthcare dashboard interface for patient records, diagnosis history, vitals, and practitioner workflows.
+- Cental: car rental website interface with a reservation-focused landing experience.
+- Builder Max: construction services website with service pages, project galleries, contact flows, and quote-focused navigation.
 - Holy Cross Alumni Portal: full-stack alumni system with role-based access, event management, and secure data handling.
-- Woz Ecommerce Platform: Shopify ecommerce platform for product presentation and conversion.
 - Budget Planner: finance web app for tracking expenses, budgets, reports, and data visualization.
 - Inventory Management System: stock, order, product, and admin workflow system.
+- 4Winners Merch: Shopify storefront for custom merchandise and print-on-demand products. Website: https://4winnersmerch.com/
+- Woz Ecommerce Platform: Shopify ecommerce platform for product presentation and conversion.
+- MegaMart: ecommerce storefront for tech products.
+- Y2DN: community organization website with storytelling navigation and involvement-focused calls to action.
 
 ## Preferred Summary
 
