@@ -61,8 +61,8 @@
             "@id": "https://www.levanrd.com/#profile",
             "url": "https://www.levanrd.com/",
             "name": "Lester Ivan Dalaguit - Full-stack Web Developer",
-            "description": "Full-stack web developer with 5 years of experience building production web applications, ecommerce platforms, and websites.",
-            "dateModified": "2026-07-23",
+            "description": "Full-stack web developer with 6+ years of experience building production web applications, ecommerce stores, business websites, and custom client systems.",
+            "dateModified": "2026-07-24",
             "inLanguage": "en-PH",
             "mainEntity": { "@id": "https://www.levanrd.com/#person" },
             "hasPart": [
@@ -77,7 +77,8 @@
             "alternateName": "Levanrd",
             "url": "https://www.levanrd.com/",
             "email": "mailto:lesterivan.dalaguit@gmail.com",
-            "jobTitle": ["Web Developer", "Full-stack Developer"],
+            "jobTitle": "Full-Stack Web Developer",
+            "telephone": "+63 966 047 6105",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Davao",
@@ -807,6 +808,13 @@
         letter-spacing: -0.04em;
       }
 
+      .resume-headline {
+        margin: 0;
+        color: var(--accent);
+        font-size: 1rem;
+        font-weight: 800;
+      }
+
       .resume-contact {
         display: flex;
         flex-wrap: wrap;
@@ -871,6 +879,15 @@
         margin: 3px 0 0;
         color: var(--muted);
         font-size: 0.92rem;
+      }
+
+      .education-item a {
+        color: var(--accent);
+        overflow-wrap: anywhere;
+      }
+
+      .certification-item {
+        grid-template-columns: 1fr;
       }
 
       .resume-date {
@@ -1151,6 +1168,10 @@
           letter-spacing: 0;
         }
 
+        .resume-headline {
+          font-size: 9pt;
+        }
+
         .resume-contact {
           gap: 4pt 11pt;
           margin-top: 2pt;
@@ -1212,6 +1233,10 @@
           gap: 10pt;
           break-inside: avoid;
           page-break-inside: avoid;
+        }
+
+        .certification-item {
+          grid-template-columns: 1fr;
         }
 
         .resume-job h3,
@@ -2003,172 +2028,186 @@
 
       <section class="view content-page resume-view" data-view="resume" aria-labelledby="resume-title">
         <div class="resume-header">
-          <h1 class="resume-name" id="resume-title">Lester Ivan Dalaguit</h1>
-          <ul class="chip-list" aria-label="Professional roles">
-            <li class="chip">Web Developer</li>
-            <li class="chip">Full-stack Developer</li>
-          </ul>
+          <h1 class="resume-name" id="resume-title">LESTER IVAN DALAGUIT</h1>
+          <p class="resume-headline">Full-Stack Web Developer | Laravel, Vue.js, WordPress, Shopify</p>
           <ul class="resume-contact">
+            <li>Davao City, Philippines</li>
+            <li><a href="tel:+639660476105">+63 966 047 6105</a></li>
             <li><a href="mailto:lesterivan.dalaguit@gmail.com">lesterivan.dalaguit@gmail.com</a></li>
-            <li><a href="https://www.levanrd.com" target="_blank" rel="noreferrer">https://www.levanrd.com</a></li>
-            <li>Davao, Philippines</li>
-            <li><a href="https://github.com/Levanrd" target="_blank" rel="noreferrer">https://github.com/Levanrd</a></li>
+            <li>Portfolio: <a href="https://levanrd.vercel.app/" target="_blank" rel="noreferrer">levanrd.vercel.app</a></li>
+            <li>GitHub: <a href="https://github.com/Levanrd" target="_blank" rel="noreferrer">github.com/Levanrd</a></li>
           </ul>
         </div>
 
         <p class="resume-summary">
-          Full-stack Developer with 5 years of experience building production web applications, e-commerce platforms,
-          and websites. Deep expertise in Vue/Nuxt and TypeScript, Laravel and Node.js/Express.js, with extensive
-          experience in performance optimization, component library architecture, MVC architecture, and deployment
-          strategies. Have shipped products from zero-to-launch at startups and at scale for enterprise clients.
-          Comfortable with debugging memory leaks, mentoring junior developers, and collaborating with design on
-          component systems.
+          Full-Stack Web Developer with 6+ years of experience building production web applications, e-commerce
+          stores, business websites, and custom client systems. Comfortable working across frontend development,
+          backend, databases, API integrations, deployment, debugging, and ongoing application maintenance.
         </p>
 
         <section class="resume-section" aria-labelledby="experience-heading">
-          <h2 id="experience-heading">Experience</h2>
+          <h2 id="experience-heading">Work Experiences</h2>
           <div class="section-rule" aria-hidden="true"></div>
 
           <div class="experience-list">
             <article class="resume-job">
               <div>
-                <h3>Web Developer &amp; SEO Specialist</h3>
-                <p class="company">4Winners Merch</p>
-                <p class="description">
-                  Shopify focused ecommerce company providing custom merchandise, print on demand products, product
-                  mockups, and online store solutions for business clients.
-                </p>
+                <h3>Web Developer and SEO Specialist</h3>
+                <p class="company">4Winners Merch | E-commerce and Print-on-Demand</p>
                 <ul>
-                  <li>Developed, customized, and maintained Shopify ecommerce stores using Liquid templating, Shopify CLI, Shopify in app editor, and Shopify AI Store Builder. Built and updated Shopify theme sections, layouts, navigation, content blocks, product pages, and ecommerce page structures based on client requirements.</li>
-                  <li>Collaborated with a co-developer on Shopify theme customization, Figma based layouts, Liquid implementation, and product sourcing support, and worked with graphic designers and account managers to integrate product mockups, branded visuals, banners, and client requested store updates.</li>
-                  <li>Provided development support for existing ecommerce projects, including debugging theme issues, updating product information, improving page sections, and implementing new features.</li>
-                  <li>Supported SEO related updates by improving page structure, content sections, product and collection details, and overall store presentation.</li>
+                  <li>Developed, customized, and maintained Shopify stores using Liquid, Shopify CLI, theme customization tools, and Shopify&rsquo;s visual editors.</li>
+                  <li>Translated Figma layouts and client requirements into responsive storefront pages, reusable sections, banners, product pages, and collection layouts.</li>
+                  <li>Collaborated with developers, designers, and account managers to integrate product mockups, branded assets, and client-requested store updates.</li>
+                  <li>Diagnosed theme and layout issues and supported on-page SEO using Ahrefs, Google Analytics, Google Search Console, keyword research, and website audit tools.</li>
                 </ul>
               </div>
-              <div class="resume-date">Jun 2025 - May 2026</div>
+              <div class="resume-date">June 2025 &ndash; May 2026 (11 months)</div>
             </article>
 
             <article class="resume-job">
               <div>
                 <h3>Software Developer</h3>
-                <p class="company">Inriver PH</p>
-                <p class="description">
-                  Cloud-based Product Information Management (PIM) platform that centralizes, enriches, and distributes product data across multiple sales channels to optimize product experiences.
-                </p>
+                <p class="company">Inriver | SaaS and Product Information Management</p>
                 <ul>
-                  <li>Developed and maintained responsive web application features using HTML, CSS, JavaScript, Vue.js, and Node.js in a sprint based development environment.</li>
-                  <li>Built frontend components, interactive pages, and UI improvements based on design requirements, development tickets, and team feedback.</li>
-                  <li>Collaborated with designers, backend developers, DevOps engineers, and QA aligned teammates to deliver reliable and user friendly application features.</li>
-                  <li>Supported backend and data related tasks by writing and optimizing SQL queries for data management, feature support, and system integration.</li>
-                  <li>Used Git for version control, including branch management, commits, pull request updates, and code review revisions.</li>
-                  <li>Worked with Azure DevOps for task tracking, documentation, deployment coordination, sprint boards, and release related development updates.</li>
-                  <li>Participated in daily standups, sprint planning, code reviews, and retrospective meetings to keep tasks aligned with team priorities.</li>
+                  <li>Developed and maintained responsive application features using Vue.js, JavaScript, HTML, CSS, Node.js, and SQL within an Agile development environment.</li>
+                  <li>Built reusable frontend components, interactive pages, and user-interface improvements based on development tickets and design requirements.</li>
+                  <li>Supported backend and data-related work by writing and optimizing SQL queries for feature development, data management, and system integration.</li>
+                  <li>Collaborated with designers, backend developers, DevOps engineers, and QA through sprint planning, daily standups, code reviews, testing, and release coordination using Git and Azure DevOps.</li>
                 </ul>
               </div>
-              <div class="resume-date">Aug 2024 - May 2025</div>
+              <div class="resume-date">August 2024 &ndash; May 2025 (9 months)</div>
             </article>
 
             <article class="resume-job">
               <div>
-                <h3>Freelance Full-stack Developer</h3>
-                <p class="company">Rochee Digital</p>
-                <p class="description">
-                  Built and delivered custom Laravel and Blade web applications for clients, handling frontend
-                  development, backend logic, database setup, deployment, hosting, DNS, and ongoing technical support.
-                </p>
+                <h3>Freelance Full-Stack Developer</h3>
+                <p class="company">Rochee Digital | Custom Software Development</p>
                 <ul>
-                  <li>Developed custom web applications using Laravel, Blade, HTML, CSS, JavaScript, and MySQL based on client requirements.</li>
-                  <li>Implemented Laravel backend features including routes, controllers, models, request validation, CRUD operations, and database relationships.</li>
-                  <li>Built responsive Blade based interfaces with reusable layouts, forms, page sections, and clean frontend structure.</li>
-                  <li>Managed hosting, DNS configuration, domain setup, SSL setup, database migration, and production deployment.</li>
-                  <li>Communicated directly with clients to clarify requirements, provide updates, and implement requested changes.</li>
+                  <li>Built and delivered custom Laravel and Blade applications, covering frontend development, backend logic, database design, deployment, and technical support.</li>
+                  <li>Developed Laravel features using routes, controllers, services, models, form requests, validation, CRUD operations, and Eloquent ORM.</li>
+                  <li>Created responsive Blade interfaces with reusable layouts, forms, components, and structured page sections.</li>
+                  <li>Managed production deployment, hosting, DNS, domains, SSL certificates, database migrations, and direct client communication.</li>
                 </ul>
               </div>
-              <div class="resume-date">Dec 2023 - Jul 2024</div>
+              <div class="resume-date">December 2023 &ndash; July 2024 (7 months)</div>
             </article>
 
             <article class="resume-job">
               <div>
                 <h3>Frontend Developer Intern</h3>
-                <p class="company">Infosoft Studio</p>
+                <p class="company">Infosoft Studio | Software Development</p>
                 <ul>
-                  <li>Developed responsive frontend interfaces using Vue.js, Nuxt, Vuetify, HTML, CSS, and JavaScript based on project requirements and assigned development tasks.</li>
-                  <li>Built reusable UI components for forms, tables, cards, layouts, and common page sections to improve consistency across the application.</li>
-                  <li>Improved user experience by refining layouts, fixing responsiveness issues, and making pages easier to use across desktop and mobile screens.</li>
-                  <li>Collaborated with backend developers to connect frontend pages with API data and resolve integration issues during development.</li>
-                  <li>Worked closely with the senior developer and team lead for task guidance, code review feedback, and frontend implementation improvements.</li>
-                  <li>Assisted in technical documentation, feature notes, and client presentation materials for web application projects.</li>
+                  <li>Developed responsive interfaces using Vue.js, Nuxt.js, Vuetify, JavaScript, HTML, and CSS.</li>
+                  <li>Integrated frontend pages with API data and collaborated with backend developers to resolve integration and usability issues.</li>
+                  <li>Improved layouts and mobile responsiveness while participating in standups, sprint planning, code reviews, documentation, and client presentations.</li>
                 </ul>
               </div>
-              <div class="resume-date">May 2023 - Aug 2023</div>
+              <div class="resume-date">May 2023 &ndash; August 2023 (3 months)</div>
             </article>
 
             <article class="resume-job">
               <div>
-                <h3>Web Developer &amp; SEO</h3>
-                <p class="company">Digital Marketing Companies (TDT Digital Marketing &amp; Twin Rams)</p>
-                <p class="description">
-                  Built, customized, and maintained WordPress and Shopify websites for local business clients through
-                  digital marketing and media company projects.
-                </p>
+                <h3>Web Developer and SEO Specialist</h3>
+                <p class="company">TDT Digital Marketing and Twin Rams Media</p>
                 <ul>
-                  <li>Developed WordPress websites, landing pages, service pages, contact forms, and responsive page layouts for client based projects.</li>
-                  <li>Customized Shopify and ecommerce pages, including product pages, collection layouts, banners, and content sections based on client requirements.</li>
-                  <li>Supported SEO related updates by improving page structure, content placement, metadata support, internal linking, and overall website organization.</li>
-                  <li>Debugged website issues including broken layouts, mobile responsiveness problems, form errors, missing images, and plugin conflicts.</li>
+                  <li>Built and maintained WordPress websites, Shopify stores, landing pages, service pages, contact forms, and responsive layouts for local business clients.</li>
+                  <li>Customized product pages, collection layouts, banners, content sections, and other e-commerce components based on client requirements.</li>
+                  <li>Improved website structure, metadata, content placement, internal linking, and technical presentation while resolving plugin conflicts, form errors, broken layouts, and responsiveness issues.</li>
                 </ul>
               </div>
-              <div class="resume-date">Jan 2020 - Apr 2023</div>
+              <div class="resume-date">January 2020 &ndash; April 2023 (3 years)</div>
             </article>
           </div>
         </section>
 
         <section class="resume-section" aria-labelledby="skills-heading">
-          <h2 id="skills-heading">Skills</h2>
+          <h2 id="skills-heading">Technical Skills</h2>
           <div class="section-rule" aria-hidden="true"></div>
 
           <div class="skills-grid">
             <div class="skill-row">
-              <h3>Professional</h3>
+              <h3>Frontend</h3>
               <ul class="chip-list">
-                <li class="chip">Client Communication</li>
-                <li class="chip">Team Collaboration</li>
-                <li class="chip">Task Documentation</li>
-                <li class="chip">Technical Support</li>
-                <li class="chip">Performance Management</li>
-                <li class="chip">Sprint and Code Review</li>
+                <li class="chip">Vue.js</li>
+                <li class="chip">Nuxt.js</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">TypeScript</li>
+                <li class="chip">HTML5</li>
+                <li class="chip">CSS3</li>
+                <li class="chip">Tailwind CSS</li>
+                <li class="chip">Vuetify</li>
+                <li class="chip">Element UI</li>
+                <li class="chip">Blade</li>
+                <li class="chip">Inertia.js</li>
+                <li class="chip">Pinia</li>
+                <li class="chip">Vue Test Utils</li>
+                <li class="chip">Playwright</li>
               </ul>
             </div>
 
             <div class="skill-row">
-              <h3>Technical</h3>
+              <h3>Backend and APIs</h3>
               <ul class="chip-list">
-                <li class="chip">Vue/Nuxt</li>
-                <li class="chip">TypeScript</li>
-                <li class="chip">Vuetify</li>
-                <li class="chip">Element UI</li>
-                <li class="chip">Node.js/Express.js</li>
+                <li class="chip">PHP</li>
                 <li class="chip">Laravel</li>
-                <li class="chip">Laravel Blade</li>
-                <li class="chip">Inertia Js</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">Express.js</li>
                 <li class="chip">REST APIs</li>
+                <li class="chip">Postman</li>
+                <li class="chip">PHPUnit</li>
+              </ul>
+            </div>
+
+            <div class="skill-row">
+              <h3>Databases</h3>
+              <ul class="chip-list">
                 <li class="chip">MySQL</li>
-                <li class="chip">MongoDB</li>
                 <li class="chip">PostgreSQL</li>
-                <li class="chip">AWS</li>
-                <li class="chip">Vercel</li>
-                <li class="chip">Render</li>
-                <li class="chip">Docker</li>
-                <li class="chip">CI/CD</li>
+                <li class="chip">MongoDB</li>
+              </ul>
+            </div>
+
+            <div class="skill-row">
+              <h3>CMS and E-commerce</h3>
+              <ul class="chip-list">
                 <li class="chip">Shopify</li>
-                <li class="chip">Liquid</li>
+                <li class="chip">Shopify Liquid</li>
                 <li class="chip">Shopify CLI</li>
                 <li class="chip">WordPress</li>
-                <li class="chip">WooCommerce</li>
+              </ul>
+            </div>
+
+            <div class="skill-row">
+              <h3>DevOps and Deployment</h3>
+              <ul class="chip-list">
+                <li class="chip">Docker</li>
                 <li class="chip">Git</li>
-                <li class="chip">Postman</li>
-                <li class="chip">Web Hosting Management (WHM)</li>
-                <li class="chip">Onpage/Technical/Offpage SEO</li>
+                <li class="chip">GitHub</li>
+                <li class="chip">Bitbucket</li>
+                <li class="chip">Azure DevOps</li>
+                <li class="chip">AWS EC2</li>
+                <li class="chip">AWS S3</li>
+                <li class="chip">DigitalOcean</li>
+                <li class="chip">Vercel</li>
+                <li class="chip">Render</li>
+                <li class="chip">VPS</li>
+                <li class="chip">Apache</li>
+                <li class="chip">Nginx</li>
+                <li class="chip">WHM</li>
+                <li class="chip">DNS and SSL configuration</li>
+              </ul>
+            </div>
+
+            <div class="skill-row">
+              <h3>Architecture and Practices</h3>
+              <ul class="chip-list">
+                <li class="chip">OOP</li>
+                <li class="chip">MVC</li>
+                <li class="chip">Monolithic applications</li>
+                <li class="chip">Agile/Scrum</li>
+                <li class="chip">Code review</li>
+                <li class="chip">Debugging</li>
+                <li class="chip">Technical documentation</li>
               </ul>
             </div>
           </div>
@@ -2182,10 +2221,31 @@
             <article class="resume-job education-item">
               <div>
                 <h3>Diploma in Information Technology</h3>
-                <p>Full-grant scholar of TESDA</p>
                 <p>Interface Computer College</p>
+                <p>Full-Grant TESDA Scholar</p>
               </div>
-              <div class="resume-date">December 2019 to Aug 2023</div>
+              <div class="resume-date">December 2019 &ndash; August 2023</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="resume-section" aria-labelledby="certification-heading">
+          <h2 id="certification-heading">Certification</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+
+          <div class="education-list">
+            <article class="resume-job education-item certification-item">
+              <div>
+                <h3>Laravel 12 and Vue 3 Full-Stack Mastery</h3>
+                <p>Udemy Online Course</p>
+                <p>Instructors: Eding Muhamad Saprudin, TutsPrime Online Education</p>
+                <p>
+                  Certificate:
+                  <a href="https://drive.google.com/file/d/17t2Wns6glrS4mP3e7nHvWoisTCrHKb45/view?usp=sharing" target="_blank" rel="noreferrer">
+                    https://drive.google.com/file/d/17t2Wns6glrS4mP3e7nHvWoisTCrHKb45/view?usp=sharing
+                  </a>
+                </p>
+              </div>
             </article>
           </div>
         </section>

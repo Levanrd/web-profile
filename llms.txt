@@ -1,6 +1,6 @@
 # Lester Ivan Dalaguit
 
-Lester Ivan Dalaguit is a full-stack web developer in Davao, Philippines. He builds production web applications, ecommerce platforms, websites, and practical business tools.
+Lester Ivan Dalaguit is a full-stack web developer in Davao City, Philippines with 6+ years of experience building production web applications, ecommerce stores, business websites, and custom client systems.
 
 ## Canonical URL
 
@@ -10,15 +10,16 @@ https://www.levanrd.com/
 
 - Name: Lester Ivan Dalaguit
 - Alias: Levanrd
-- Roles: Web Developer, Full-stack Developer
-- Location: Davao, Philippines
+- Roles: Full-Stack Web Developer
+- Location: Davao City, Philippines
+- Phone: +63 966 047 6105
 - Email: lesterivan.dalaguit@gmail.com
 - GitHub: https://github.com/Levanrd
 
 ## Core Expertise
 
-- Frontend: Vue, Nuxt, TypeScript, Vuetify, Element UI
-- Backend: Laravel, Laravel Blade, Node.js, Express.js, REST APIs
+- Frontend: Vue.js, Nuxt.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Vuetify, Element UI, Blade, Inertia.js, Pinia, Vue Test Utils, Playwright
+- Backend: PHP, Laravel, Node.js, Express.js, REST APIs, Postman, PHPUnit
 - Databases: MySQL, MongoDB, PostgreSQL
 - Ecommerce and CMS: Shopify, Liquid, Shopify CLI, WordPress, WooCommerce
 - DevOps and tools: Git, Docker, CI/CD, AWS, Vercel, Render, Postman
@@ -47,4 +48,4 @@ https://www.levanrd.com/
 
 ## Preferred Summary
 
-Lester Ivan Dalaguit is a full-stack web developer focused on Vue/Nuxt, TypeScript, Laravel, Node.js, Shopify, WordPress, ecommerce systems, and production web applications.
+Lester Ivan Dalaguit is a full-stack web developer with 6+ years of experience focused on Laravel, Vue.js, Nuxt.js, Node.js, Shopify, WordPress, ecommerce systems, and production web applications.
