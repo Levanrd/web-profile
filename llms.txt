@@ -9,7 +9,7 @@ https://www.levanrd.com/
 ## Primary Profile
 
 - Name: Lester Ivan Dalaguit
-- Alias: Levanrd
+- Display name: Lester
 - Roles: Full-Stack Web Developer
 - Location: Davao City, Philippines
 - Phone: +63 966 047 6105
@@ -30,14 +30,21 @@ https://www.levanrd.com/
 - Aquila: Nuxt and Laravel quote-to-invoice workflow platform for contractor teams.
 - Tech Care: Laravel and Inertia healthcare operations application for patient records, scheduling, messaging, and billing.
 
+## Website Templates
+
+- Jerezee Construction: construction company website template available for purchase and customization.
+- Tridel Construction: construction company website template available for purchase and customization.
+- Room & Reverie: interior design website template available for purchase and customization.
+- Creative Stoneworks: stonework business website template available for purchase and customization.
+- Willbanks Design: architecture and design website template available for purchase and customization.
+- LifeSure: insurance provider website template available for purchase and customization.
+- Cental: car rental website template available for purchase and customization.
+- Builder Max: construction services website template available for purchase and customization.
+
 ## Selected Projects
 
 - Aquila: Nuxt and Laravel quote-to-invoice workflow platform for contractor teams.
 - Tech Care: Laravel and Inertia healthcare operations application.
-- RankForge: Laravel and Inertia AI SEO lead-generation content builder.
-- LifeSure: insurance provider website with life insurance, company, services, and contact pages.
-- Cental: car rental website interface with a reservation-focused landing experience.
-- Builder Max: construction services website with service pages, project galleries, contact flows, and quote-focused navigation.
 - Holy Cross Alumni Portal: full-stack alumni system with role-based access, event management, and secure data handling.
 - Budget Planner: finance web app for tracking expenses, budgets, reports, and data visualization.
 - Inventory Management System: stock, order, product, and admin workflow system.
