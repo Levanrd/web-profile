@@ -1,0 +1,540 @@
+{
+  "projects": [
+    {
+      "name": "Aquila",
+      "description": "Quote-to-invoice workflow platform for contractor teams, covering customers, jobs, estimates, RFQs, suppliers, scheduling, invoicing, and reporting.",
+      "tech": "Nuxt, Laravel",
+      "images": [
+        {
+          "src": "img/aquila/dashboard.png",
+          "alt": "Aquila contractor workflow dashboard preview 1"
+        },
+        {
+          "src": "img/aquila/jobs.png",
+          "alt": "Aquila jobs workspace preview 2"
+        },
+        {
+          "src": "img/aquila/login.png",
+          "alt": "Aquila login page preview 3"
+        },
+        {
+          "src": "img/aquila/reports.png",
+          "alt": "Aquila reports workspace preview 4"
+        },
+        {
+          "src": "img/aquila/supplier_portal.png",
+          "alt": "Aquila supplier portal preview 5"
+        },
+        {
+          "src": "img/aquila/supplier_portal_links.png",
+          "alt": "Aquila supplier portal links preview 6"
+        }
+      ],
+      "links": []
+    },
+    {
+      "name": "Tech Care",
+      "description": "Healthcare operations application for patient records, scheduling, messaging, billing, and practitioner workflows.",
+      "tech": "Laravel, Inertia",
+      "images": [
+        {
+          "src": "img/tech-care/overview.png",
+          "alt": "Tech Care healthcare operations overview preview 1"
+        },
+        {
+          "src": "img/tech-care/patients.png",
+          "alt": "Tech Care patient records preview 2"
+        },
+        {
+          "src": "img/tech-care/schedule.png",
+          "alt": "Tech Care appointment schedule preview 3"
+        },
+        {
+          "src": "img/tech-care/messaging.png",
+          "alt": "Tech Care patient messaging preview 4"
+        },
+        {
+          "src": "img/tech-care/login.png",
+          "alt": "Tech Care login page preview 5"
+        }
+      ],
+      "links": []
+    },
+    {
+      "name": "Holy Cross Alumni Portal",
+      "description": "Full-stack alumni system with role-based access, event management, and secure data handling.",
+      "tech": "Vue, Vuex, Axios, Vuetify, Sweet Alerts, Laravel, Laravel Sanctum, MySQL, REST API",
+      "images": [
+        {
+          "src": "img/alumni/alumni-web.png",
+          "alt": "Holy Cross Alumni Portal preview 1"
+        },
+        {
+          "src": "img/alumni/alumni-dash.png",
+          "alt": "Holy Cross Alumni Portal preview 2"
+        }
+      ],
+      "links": []
+    },
+    {
+      "name": "Budget Planner",
+      "description": "Finance web app for tracking expenses, budgets, reports, and data visualization.",
+      "tech": "Vue, Element Plus, Axios, ECharts, Vue Router, Express.js, JWT, bcrypt, pdfkit, Mongoose, MongoDB",
+      "images": [
+        {
+          "src": "img/budgeting-app/login.png",
+          "alt": "Budget Planner preview 1"
+        },
+        {
+          "src": "img/budgeting-app/register.png",
+          "alt": "Budget Planner preview 2"
+        },
+        {
+          "src": "img/budgeting-app/dashboard.png",
+          "alt": "Budget Planner preview 3"
+        },
+        {
+          "src": "img/budgeting-app/transactions.png",
+          "alt": "Budget Planner preview 4"
+        },
+        {
+          "src": "img/budgeting-app/monthlyplan.png",
+          "alt": "Budget Planner preview 5"
+        },
+        {
+          "src": "img/budgeting-app/reports.png",
+          "alt": "Budget Planner preview 6"
+        },
+        {
+          "src": "img/budgeting-app/admin.png",
+          "alt": "Budget Planner preview 7"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://budgeting-app-xi-three.vercel.app/login",
+          "label": "Preview Live"
+        },
+        {
+          "href": "https://github.com/Levanrd/budgeting-app",
+          "label": "View Repo"
+        }
+      ]
+    },
+    {
+      "name": "Inventory Management System",
+      "description": "System for managing stock, orders, products, and admin workflows with scalable backend logic.",
+      "tech": "Vue, Vuex, Element UI, Axios, Express.js, bcrypt, JWT, Mongoose, MongoDB",
+      "images": [
+        {
+          "src": "img/inv/login.png",
+          "alt": "Inventory Management System preview 1"
+        },
+        {
+          "src": "img/inv/register.png",
+          "alt": "Inventory Management System preview 2"
+        },
+        {
+          "src": "img/inv/dashboard.png",
+          "alt": "Inventory Management System preview 3"
+        },
+        {
+          "src": "img/inv/products.png",
+          "alt": "Inventory Management System preview 4"
+        },
+        {
+          "src": "img/inv/orders.png",
+          "alt": "Inventory Management System preview 5"
+        },
+        {
+          "src": "img/inv/admin-setup.png",
+          "alt": "Inventory Management System preview 6"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://github.com/Levanrd/inv-management",
+          "label": "View Repo"
+        }
+      ]
+    },
+    {
+      "name": "4Winners Merch",
+      "description": "Shopify ecommerce storefront for custom merchandise, branded product packages, print-on-demand products, and online store services.",
+      "tech": "Shopify",
+      "images": [
+        {
+          "src": "img/4winners/home.png",
+          "alt": "4Winners Merch Shopify homepage preview 1"
+        },
+        {
+          "src": "img/4winners/catalog.png",
+          "alt": "4Winners Merch product catalog preview 2"
+        },
+        {
+          "src": "img/4winners/product.png",
+          "alt": "4Winners Merch product page preview 3"
+        },
+        {
+          "src": "img/4winners/cart.png",
+          "alt": "4Winners Merch shopping cart preview 4"
+        },
+        {
+          "src": "img/4winners/about.png",
+          "alt": "4Winners Merch about page preview 5"
+        },
+        {
+          "src": "img/4winners/contact.png",
+          "alt": "4Winners Merch contact page preview 6"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://4winnersmerch.com/",
+          "label": "Preview Live"
+        }
+      ]
+    },
+    {
+      "name": "Woz Ecommerce Platform",
+      "description": "Custom ecommerce platform focused on product presentation, performance, and conversion for a US-based brand.",
+      "tech": "Shopify, Shopify Payments, PayPal, Stripe, HTML, CSS, JavaScript, Liquid",
+      "images": [
+        {
+          "src": "img/woz/wozhome.png",
+          "alt": "Woz Ecommerce Platform preview 1"
+        },
+        {
+          "src": "img/woz/wozcatalog.png",
+          "alt": "Woz Ecommerce Platform preview 2"
+        },
+        {
+          "src": "img/woz/wozcontact.png",
+          "alt": "Woz Ecommerce Platform preview 3"
+        },
+        {
+          "src": "img/woz/wozcart.png",
+          "alt": "Woz Ecommerce Platform preview 4"
+        },
+        {
+          "src": "img/woz/wozcheckout.png",
+          "alt": "Woz Ecommerce Platform preview 5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://wozmerch.com/",
+          "label": "Preview Live"
+        }
+      ]
+    },
+    {
+      "name": "MegaMart",
+      "description": "Ecommerce storefront for tech products with category browsing, deal sections, and a polished shopping homepage.",
+      "tech": "JavaScript, ecommerce UI, Liquid",
+      "images": [
+        {
+          "src": "img/megamart/hero.png",
+          "alt": "MegaMart storefront preview 1"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://github.com/Levanrd/MegaMart",
+          "label": "View Repo"
+        }
+      ]
+    },
+    {
+      "name": "Y2DN",
+      "description": "Community organization website with a full-screen hero, storytelling navigation, and involvement-focused calls to action.",
+      "tech": "HTML, CSS, Bootstrap, JavaScript",
+      "images": [
+        {
+          "src": "img/y2dn/hero.png",
+          "alt": "Y2DN website preview 1"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://y2dn.vercel.app/",
+          "label": "Preview Live"
+        },
+        {
+          "href": "https://github.com/Levanrd/youth_to_the_nations",
+          "label": "View Repo"
+        }
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "name": "Jerezee Construction",
+      "description": "A bold construction company template designed to present services, project experience, and a clear path to request a quote.",
+      "tech": "",
+      "images": [
+        {
+          "src": "img/jerezee/Screenshot%202026-08-18%20215420.png",
+          "alt": "Jerezee Construction website template home page"
+        },
+        {
+          "src": "img/jerezee/Screenshot%202026-08-19%20003356.png",
+          "alt": "Jerezee Construction website template preview 2"
+        },
+        {
+          "src": "img/jerezee/Screenshot%202026-08-19%20003422.png",
+          "alt": "Jerezee Construction website template preview 3"
+        },
+        {
+          "src": "img/jerezee/Screenshot%202026-08-19%20003442.png",
+          "alt": "Jerezee Construction website template preview 4"
+        },
+        {
+          "src": "img/jerezee/Screenshot%202026-08-19%20003503.png",
+          "alt": "Jerezee Construction website template preview 5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://jerezee-construction.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "Tridel Construction",
+      "description": "A refined construction template for firms that want to highlight expertise, completed work, and client-focused services.",
+      "tech": "",
+      "images": [
+        {
+          "src": "img/tridel/Screenshot%202026-08-18%20215231.png",
+          "alt": "Tridel Construction website template home page"
+        },
+        {
+          "src": "img/tridel/Screenshot%202026-08-19%20003135.png",
+          "alt": "Tridel Construction website template preview 2"
+        },
+        {
+          "src": "img/tridel/Screenshot%202026-08-19%20003157.png",
+          "alt": "Tridel Construction website template preview 3"
+        },
+        {
+          "src": "img/tridel/Screenshot%202026-08-19%20003223.png",
+          "alt": "Tridel Construction website template preview 4"
+        },
+        {
+          "src": "img/tridel/Screenshot%202026-08-19%20003243.png",
+          "alt": "Tridel Construction website template preview 5"
+        },
+        {
+          "src": "img/tridel/Screenshot%202026-08-19%20003258.png",
+          "alt": "Tridel Construction website template preview 6"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://tridel-construction.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "Room & Reverie",
+      "description": "An editorial interior design template for studios presenting spaces, services, and an elevated visual portfolio.",
+      "tech": "",
+      "images": [
+        {
+          "src": "img/roomandreverie/Screenshot%202026-08-18%20215341.png",
+          "alt": "Room and Reverie website template home page"
+        },
+        {
+          "src": "img/roomandreverie/Screenshot%202026-08-19%20002319.png",
+          "alt": "Room and Reverie website template preview 2"
+        },
+        {
+          "src": "img/roomandreverie/Screenshot%202026-08-19%20002353.png",
+          "alt": "Room and Reverie website template preview 3"
+        },
+        {
+          "src": "img/roomandreverie/Screenshot%202026-08-19%20002412.png",
+          "alt": "Room and Reverie website template preview 4"
+        },
+        {
+          "src": "img/roomandreverie/Screenshot%202026-08-19%20002431.png",
+          "alt": "Room and Reverie website template preview 5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://roomandreverie.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "Creative Stoneworks",
+      "description": "A tactile portfolio template for stonework specialists to showcase craftsmanship, materials, and custom installations.",
+      "tech": "",
+      "images": [
+        {
+          "src": "img/stonework/Screenshot%202026-08-18%20215320.png",
+          "alt": "Creative Stoneworks website template home page"
+        },
+        {
+          "src": "img/stonework/Screenshot%202026-08-19%20002841.png",
+          "alt": "Creative Stoneworks website template preview 2"
+        },
+        {
+          "src": "img/stonework/Screenshot%202026-08-19%20002910.png",
+          "alt": "Creative Stoneworks website template preview 3"
+        },
+        {
+          "src": "img/stonework/Screenshot%202026-08-19%20002944.png",
+          "alt": "Creative Stoneworks website template preview 4"
+        },
+        {
+          "src": "img/stonework/Screenshot%202026-08-19%20003020.png",
+          "alt": "Creative Stoneworks website template preview 5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://creative-stoneworks.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "Willbanks Design",
+      "description": "A minimal architecture and design template built around strong project imagery, services, and studio credibility.",
+      "tech": "",
+      "images": [
+        {
+          "src": "img/willbanks/Screenshot%202026-08-18%20215254.png",
+          "alt": "Willbanks Design website template home page"
+        },
+        {
+          "src": "img/willbanks/Screenshot%202026-08-19%20002535.png",
+          "alt": "Willbanks Design website template preview 2"
+        },
+        {
+          "src": "img/willbanks/Screenshot%202026-08-19%20002558.png",
+          "alt": "Willbanks Design website template preview 3"
+        },
+        {
+          "src": "img/willbanks/Screenshot%202026-08-19%20002633.png",
+          "alt": "Willbanks Design website template preview 4"
+        },
+        {
+          "src": "img/willbanks/Screenshot%202026-08-19%20002704.png",
+          "alt": "Willbanks Design website template preview 5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://willbanks-design.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "LifeSure",
+      "description": "Insurance provider website with a polished marketing flow for life insurance, company, services, and contact pages.",
+      "tech": "HTML, CSS, Bootstrap, JavaScript",
+      "images": [
+        {
+          "src": "img/lifesure/Screenshot%202026-06-09%20143013.png",
+          "alt": "LifeSure insurance provider website preview 1"
+        },
+        {
+          "src": "img/lifesure/Screenshot%202026-06-09%20143025.png",
+          "alt": "LifeSure about page preview 2"
+        },
+        {
+          "src": "img/lifesure/Screenshot%202026-06-09%20143041.png",
+          "alt": "LifeSure services page preview 3"
+        },
+        {
+          "src": "img/lifesure/Screenshot%202026-06-09%20143100.png",
+          "alt": "LifeSure contact page preview 4"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://lifesure-six.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "Cental",
+      "description": "Car rental website interface with a reservation-focused landing experience and responsive page layout.",
+      "tech": "HTML, CSS, Bootstrap, JavaScript",
+      "images": [
+        {
+          "src": "img/cental/hero.png",
+          "alt": "Cental website preview 1"
+        },
+        {
+          "src": "img/cental/Screenshot%202026-08-19%20004632.png",
+          "alt": "Cental website template preview 2"
+        },
+        {
+          "src": "img/cental/Screenshot%202026-08-19%20004651.png",
+          "alt": "Cental website template preview 3"
+        },
+        {
+          "src": "img/cental/Screenshot%202026-08-19%20004709.png",
+          "alt": "Cental website template preview 4"
+        },
+        {
+          "src": "img/cental/Screenshot%202026-08-19%20004733.png",
+          "alt": "Cental website template preview 5"
+        },
+        {
+          "src": "img/cental/Screenshot%202026-08-19%20004753.png",
+          "alt": "Cental website template preview 6"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://cental-phi.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    },
+    {
+      "name": "Builder Max",
+      "description": "Construction services website with service pages, project galleries, contact flows, and quote-focused navigation.",
+      "tech": "HTML, CSS, Bootstrap, JavaScript",
+      "images": [
+        {
+          "src": "img/builder/Screenshot%202026-06-09%20124651.png",
+          "alt": "Builder Max construction services website preview 1"
+        },
+        {
+          "src": "img/builder/Screenshot%202026-06-09%20142823.png",
+          "alt": "Builder Max services page preview 2"
+        },
+        {
+          "src": "img/builder/Screenshot%202026-06-09%20142839.png",
+          "alt": "Builder Max about page preview 3"
+        },
+        {
+          "src": "img/builder/Screenshot%202026-06-09%20142902.png",
+          "alt": "Builder Max projects page preview 4"
+        },
+        {
+          "src": "img/builder/Screenshot%202026-06-09%20142917.png",
+          "alt": "Builder Max contact page preview 5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://buildermax.vercel.app/",
+          "label": "View Template"
+        }
+      ]
+    }
+  ]
+}

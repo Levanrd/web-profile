@@ -1,0 +1,12 @@
+{
+  "mode": "Built-in image_gen",
+  "purpose": "Three initial homepage hero art-direction references. Final page mockups are screenshots of the actual implementation using the existing project images.",
+  "common_prompt": "Use case: ui-mockup. Create a high fidelity single horizontal 1536x1024 desktop homepage HERO SECTION design reference for the real portfolio of Lester Ivan Dalaguit. Show exactly one hero section, screen-edge UI view, no device frames or perspective, readable text. ",
+  "directions": {
+    "studio": "Bold studio. cobalt #1749d1 everywhere, pale silver typography, very large grotesk lettering. top aligned wide editorial hero, headline left, narrow right contextual paragraph, wide real-looking contractor dashboard preview underneath. Confident strict Swiss grid. Hero headline 'Full-stack developer.' subcopy 'Web applications, ecommerce, and practical tools. Built in Davao, Philippines.' Primary CTA 'Explore projects'. Navigation wordmark Lester then Building Projects Templates Resume. No glows or abstract spheres.",
+    "dark": "Refined dark graphite #14171d and blue #4b8cff accent. Hero with balanced generous negative space, typography forward left, a large contractor dashboard preview spanning lower portion; crisp technical sans. Headline 'Full-stack developer.' subcopy 'Web applications, ecommerce, and practical tools. Built in Davao, Philippines.' CTA 'Explore projects'. Navigation Lester Building Projects Templates Resume. Matte finish no glows.",
+    "light": "Clean light silver #f1f3f5 and blue #1749d1 accent, generous asymmetric whitespace, understated sans editorial type, desktop hero with project preview to the left and identity and headline to right. Headline 'Full-stack developer.' subcopy 'Web applications, ecommerce, and practical tools. Built in Davao, Philippines.' CTA 'Explore projects'. Navigation Lester Building Projects Templates Resume. Flat hairline borders."
+  },
+  "common_suffix": " Preserve brand name Lester. No invented clients, metrics, portraits or testimonials. This is one of three different design references. Strong readable typography and uncluttered navigation.",
+  "transparent_background": false
+}

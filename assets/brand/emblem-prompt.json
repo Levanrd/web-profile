@@ -1,0 +1,8 @@
+{
+  "mode": "Built-in image_gen",
+  "intent": "Edit of the selected logo",
+  "reference": "assets/brand/lester-logo.png",
+  "output": "assets/brand/lester-emblem.png",
+  "transparent_background": true,
+  "prompt": "Use case: logo-brand / precise-object-edit. The supplied image is the edit target: the currently selected Lester logo. Create a clean simplified standalone emblem from ONLY its circular negative-space L symbol on the left. Remove the entire 'Lester' wordmark, all other letters, and all text. Preserve the recognizable round outer silhouette and the open curved L channel exiting toward the lower right, with clean smooth edges and generous negative space. Flat solid cobalt #1749d1, no gradients, no lighting, no glow, no shadow, no metallic effects, no textures. Center this one simple emblem on a square 1024x1024 transparent canvas, filling about 85% of the width and height with an even modest transparent margin. Genuine transparent background, no checkerboard drawn into pixels. One symbol only, no repeated logo, no presentation board. Keep its silhouette simple and legible as a 32px website header icon and favicon. Preserve the design's identity rather than inventing a new concept."
+}

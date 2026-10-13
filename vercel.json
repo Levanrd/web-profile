@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/building", "destination": "/projects/", "permanent": true },
+    { "source": "/building/:path*", "destination": "/projects/", "permanent": true },
+    { "source": "/templates", "destination": "/projects/", "permanent": true },
+    { "source": "/templates/:path*", "destination": "/projects/", "permanent": true }
+  ]
+}

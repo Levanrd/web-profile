@@ -1,1 +1,15 @@
 ErrorDocument 404 /404.html
+
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/(building|templates)(/index\.html)?/?$ /projects/
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2|webp|png|jpg|jpeg|css|js)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>

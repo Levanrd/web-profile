@@ -1,0 +1,37 @@
+{
+  "mode": "Built-in image_gen",
+  "transparent_background": true,
+  "common_prompt": "Use case: logo-brand. Generate one actual professional logo asset for the personal full-stack developer portfolio of Lester Ivan Dalaguit, brand name exactly 'Lester'. This brand's selected website style is bold studio, strong refined grotesk typography, cobalt #1749d1, confident Swiss composition. Create a horizontal symbol + custom Lester wordmark lockup centered on a 1536x1024 canvas with a genuinely transparent background. Use only solid cobalt #1749d1 for all visible pixels; clean precise flat vector-like geometry and sharp high-quality edges. Symbol at left, wordmark at right, carefully optically aligned with generous spacing. The logo should occupy about 80% of canvas width and 25-35% of height, large enough to assess, no tiny details. The wordmark must read exactly 'Lester', spelled L-e-s-t-e-r, uppercase L then lowercase letters. The symbol must be memorable at 24px, well balanced, ownable. No mockup board, no scene, no background color, no shadow, no gradients, no glow, no 3D, no decorative text or captions, no tagline, no option number, no watermark. Do not resemble or copy any existing famous brand mark. ",
+  "variants": [
+    {
+      "id": 1,
+      "name": "Modular L",
+      "slug": "01-modular-l",
+      "direction": "Concept: building from modules. Design a substantial asymmetric L symbol from three fitted rectangular modules, with a subtle offset joint that suggests assembled building blocks and a crisp short diagonal cut at the inside elbow. Angular silhouette, bold mass, restrained negative space. Wordmark: compact contemporary grotesk, medium-bold, subtly squared terminals. Avoid just a plain typed letter L; make this a designed emblem. The emblem is not a lightning bolt."
+    },
+    {
+      "id": 2,
+      "name": "LD Monogram",
+      "slug": "02-ld-monogram",
+      "direction": "Concept: a personal identity from Lester Dalaguit's initials. Fuse L and D into a SINGLE clear geometric monogram, a vertical spine and rounded D outer wall, with a hidden angular L carved into its interior. Rounded rectangular silhouette, intelligent negative space, no enclosing decorative badge. The L and D should both be perceptible. Wordmark: strong wide grotesk with meticulous kerning, regular rounded curves. No scripts or luxury crest."
+    },
+    {
+      "id": 3,
+      "name": "Paired Frames",
+      "slug": "03-paired-frames",
+      "direction": "Concept: full-stack work connects the visible interface and the underlying system. Invent an abstract symbol from TWO offset open rectangular frames which share a single central vertical edge, producing a compact architectural mark with deliberate gaps and an unmistakable stepped silhouette. The design is asymmetric and readable rather than a generic chain link, coding chevron, or box. Wordmark: precise slightly condensed grotesk, medium weight with straight-cut terminals. Distinct from an L monogram."
+    },
+    {
+      "id": 4,
+      "name": "Negative-space L",
+      "slug": "04-negative-space-l",
+      "direction": "Concept: clarity inside a complete system. Design one simple solid circular disc with a custom angular L path cut out of its interior; the cutout opens through the lower-right edge so the silhouette feels like a connected route rather than a stamped letter inside a circle. Use a broad channel and generous negative space for 24px recognition. Round outer silhouette contrasts with the geometric L inside. Wordmark: confident clean rounded grotesk, semibold. Avoid resembling the Lexus logo, LG, or any famous circular initial logo."
+    },
+    {
+      "id": 5,
+      "name": "Lester Ligature",
+      "slug": "05-lester-ligature",
+      "direction": "Concept: a distinctive signature through typography, not handwriting. Design a bespoke 'Lester' wordmark with a subtle connected s-t ligature, a stepped cut in the uppercase L foot, and consistent horizontal terminals, bold studio character. Accompany it on the left with a freestanding compact symbol extracted from the custom L: a broad vertical stroke, a long horizontal foot and a contrasting short diagonal inset at their junction. Keep the lettering highly legible; the ligature must not change the spelling. Wide open counters, slightly extended letter proportions, contemporary typographic identity. No cursive, no underlining, no generic angle brackets."
+    }
+  ]
+}

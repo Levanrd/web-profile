@@ -1,0 +1,27 @@
+{
+  "results": [
+    "studio/home: responsive and rendered",
+    "studio/projects: responsive and rendered",
+    "studio/resume: responsive and rendered",
+    "studio/404: responsive and rendered",
+    "dark/home: responsive and rendered",
+    "dark/projects: responsive and rendered",
+    "dark/resume: responsive and rendered",
+    "dark/404: responsive and rendered",
+    "light/home: responsive and rendered",
+    "light/projects: responsive and rendered",
+    "light/resume: responsive and rendered",
+    "light/404: responsive and rendered",
+    "Filters, gallery controls, Escape and focus restoration, template inquiry, legacy links, persistent theme, PDF, print, and no-JS content passed."
+  ],
+  "errors": [],
+  "mockups": 12,
+  "projects": 17,
+  "viewports": [
+    1440,
+    1280,
+    768,
+    390,
+    360
+  ]
+}

@@ -6,6 +6,12 @@ Lester Ivan Dalaguit is a full-stack web developer in Davao City, Philippines wi
 
 https://www.levanrd.com/
 
+## Portfolio Pages
+
+- Home: https://www.levanrd.com/
+- Projects: https://www.levanrd.com/projects/
+- Resume: https://www.levanrd.com/resume/
+
 ## Primary Profile
 
 - Name: Lester Ivan Dalaguit
@@ -18,11 +24,12 @@ https://www.levanrd.com/
 
 ## Core Expertise
 
-- Frontend: Vue.js, Nuxt.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Vuetify, Element UI, Blade, Inertia.js, Pinia, Vue Test Utils, Playwright
+- Frontend: Next.js, React.js, Vue.js, Nuxt.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Vuetify, Element UI, Blade, Inertia.js, Pinia, Vue Test Utils, Playwright
 - Backend: PHP, Laravel, Node.js, Express.js, REST APIs, Postman, PHPUnit
-- Databases: MySQL, MongoDB, PostgreSQL
+- Databases: MySQL, MongoDB, PostgreSQL, Supabase
 - Ecommerce and CMS: Shopify, Liquid, Shopify CLI, WordPress, WooCommerce
 - DevOps and tools: Git, Docker, CI/CD, AWS, Vercel, Render, Postman
+- AI development tools: Codex
 - SEO: On-page SEO, technical SEO, off-page SEO, ecommerce SEO support
 
 ## Current Builds
@@ -31,6 +38,8 @@ https://www.levanrd.com/
 - Tech Care: Laravel and Inertia healthcare operations application for patient records, scheduling, messaging, and billing.
 
 ## Website Templates
+
+All website samples are showcased on the Projects page: https://www.levanrd.com/projects/
 
 - Jerezee Construction: construction company website template available for purchase and customization.
 - Tridel Construction: construction company website template available for purchase and customization.
