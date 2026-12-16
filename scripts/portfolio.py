@@ -73,7 +73,7 @@ HERO = f'''<section class="badge-hero" aria-label="Introduction">
               <strong>Lester Ivan Dalaguit</strong>
               <span class="id-role">Full-Stack Developer</span>
               <span class="id-bio">Davao City, Philippines<br>6+ years of experience<br>Laravel · Vue.js · Nuxt.js · Shopify</span>
-              <img src="/assets/badge/portfolio.svg" width="148" height="148" alt="Scan for levanrd.vercel.app">
+              <img src="/assets/badge/github.svg" width="148" height="148" alt="Scan to open Lester’s GitHub profile at github.com/Levanrd">
               <span class="id-email">lesterivan.dalaguit@gmail.com</span>
               {FLIP}
             </span>

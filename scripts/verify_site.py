@@ -30,7 +30,11 @@ for name in paths:
     assert soup.select_one('.mast .brand').get_text(strip=True) == 'L'
     if name == 'index.html':
         assert soup.select_one('.badge .portrait img')['src'] == '/assets/badge/avatar.webp'
-        assert soup.select_one('.id-back img')['src'] == '/assets/badge/portfolio.svg'
+        badge_qr = soup.select_one('.id-back img')
+        assert badge_qr['src'] == '/assets/badge/github.svg'
+        profile = soup.select_one('link[rel=me]')['href']
+        assert ElementTree.parse(ROOT / badge_qr['src'].lstrip('/')).findtext('{http://www.w3.org/2000/svg}title') == profile
+        assert profile.removeprefix('https://') in badge_qr['alt']
     assert soup.select_one('#contact a[href^="mailto:"]')
     print(f'{name}: unique metadata, canonical, one H1, valid JSON-LD, social image')
 
