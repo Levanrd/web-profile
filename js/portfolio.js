@@ -42,6 +42,10 @@
         root.style.setProperty('--ty', rect.y + rect.height / 2 + 'px');
         root.classList.add('switching');
         const current = transition = document.startViewTransition(change);
+        // Skipping an in-flight reveal still applies the requested theme.
+        current.ready.catch(error => {
+          if (error.name !== 'AbortError') console.error(error);
+        });
         current.finished.finally(() => {
           if (transition === current) root.classList.remove('switching');
         });

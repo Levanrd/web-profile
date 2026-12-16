@@ -272,13 +272,12 @@ body::after {
   .mast{font-size:13px;gap:2vw}
 }
 @media(prefers-reduced-motion:no-preference){
-  @view-transition{navigation:auto}
-  ::view-transition-old(root){animation:leave .24s ease-in both}
-  ::view-transition-new(root){animation:enter .38s ease-out both}
+  /* Keep the masthead stable while the next page settles into view. */
+  .projects,.resume,.missing,.greeting{animation:arrive .38s ease-out}
   .switching::view-transition-old(root),.switching::view-transition-new(root){animation:none;mix-blend-mode:normal}
   .switching::view-transition-new(root){animation:light .7s cubic-bezier(.64,0,.22,1) both}
   @keyframes light{from{clip-path:circle(0 at var(--tx) var(--ty))}to{clip-path:circle(145vmax at var(--tx) var(--ty))}}
-  @keyframes leave{to{opacity:0}}
+  @keyframes arrive{from{opacity:.65;transform:translateY(8px)}}
   @keyframes enter{from{opacity:0;transform:translateY(10px)}}
   .fade{transition:background-color .45s,color .45s,filter .45s}
   dialog[open],details[open]>div{animation:enter .28s ease-out}
