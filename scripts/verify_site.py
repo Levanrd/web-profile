@@ -6,7 +6,7 @@ from xml.etree import ElementTree
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-ORIGIN = 'https://www.levanrd.com'
+ORIGIN = 'https://levanrd.vercel.app'
 paths = ['index.html', 'projects/index.html', 'resume/index.html']
 titles, descriptions, canonicals = set(), set(), set()
 for name in paths:
@@ -24,10 +24,14 @@ for name in paths:
     structured = json.loads(soup.select_one('script[type="application/ld+json"]').string)
     assert structured['@context'] == 'https://schema.org'
     assert structured['@graph']
-    assert soup.html['data-theme'] == 'dark', name
-    assert [a.get_text(strip=True) for a in soup.select('.site-header nav a')] == ['Projects', 'Resume'], name
-    assert soup.select_one('.site-header .brand')['href'] == '/'
-    assert soup.select_one('.site-header .brand img')['src'] == '/assets/brand/lester-emblem.png'
+    assert soup.html['data-theme'] == 'light', name
+    assert [a.get_text(strip=True) for a in soup.select('.mast nav a')] == ['Projects', 'Resume', 'Contact'], name
+    assert soup.select_one('.mast .brand')['href'] == '/'
+    assert soup.select_one('.mast .brand').get_text(strip=True) == 'L'
+    if name == 'index.html':
+        assert soup.select_one('.badge .portrait img')['src'] == '/assets/badge/avatar.webp'
+        assert soup.select_one('.id-back img')['src'] == '/assets/badge/portfolio.svg'
+    assert soup.select_one('#contact a[href^="mailto:"]')
     print(f'{name}: unique metadata, canonical, one H1, valid JSON-LD, social image')
 
 for path in [ROOT / p for p in paths] + [ROOT / '404.html'] + list((ROOT / 'mockups').rglob('*.html')):
@@ -46,8 +50,19 @@ sitemap = ElementTree.parse(ROOT / 'sitemap.xml')
 locations = {loc.text for loc in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 assert locations == canonicals, 'Sitemap must exactly match canonical indexable pages'
 projects = BeautifulSoup((ROOT / 'projects/index.html').read_text(encoding='utf-8'), 'html.parser')
-assert len(projects.select('.work-card')) == 17
-assert len(projects.select('.work-card[data-category="Websites"]')) == 9
+assert len(projects.select('.project')) == 17
+assert len(projects.select('.project[data-category="Websites"]')) == 9
+assert len(projects.select('.project[data-category="Ecommerce"]')) == 3
+assert len(projects.select('.project[data-category="Applications"]')) == 5
+data = json.loads((ROOT / 'content/portfolio.json').read_text(encoding='utf-8'))
+gallery = json.loads(projects.select_one('#gallery-data').string)
+for row, original in zip(projects.select('.project'), data['projects'] + data['templates'], strict=True):
+    assert original['description'] in row.get_text()
+    assert original['tech'] in row.get_text()
+    assert [a['href'] for a in row.select('a')] == [a['href'] for a in original['links']]
+    assert gallery[row['id']]['images'] == original['images']
+    for image in original['images']:
+        assert (ROOT / unquote(image['src'])).is_file()
 assert len(projects.select('[data-buy-template]')) == 8
 structured = json.loads(projects.select_one('script[type="application/ld+json"]').string)
 assert len(next(item for item in structured['@graph'] if item['@type'] == 'ItemList')['itemListElement']) == 17
@@ -57,6 +72,9 @@ for old in ['building', 'templates']:
     assert 'noindex' in redirect.select_one('meta[name=robots]')['content']
 resume = BeautifulSoup((ROOT / 'resume/index.html').read_text(encoding='utf-8'), 'html.parser')
 assert len(resume.select('.experience-list .resume-job')) == 5
+assert len(resume.select('.chip')) == 54
+assert len(resume.select('.skill-row')) == 7
+assert (ROOT / unquote(resume.select_one('[download]')['href'].lstrip('/'))).is_file()
 active = [p for p in (ROOT / 'mockups').glob('*/*/index.html') if p.parent.name in ['home', 'projects', 'resume', '404']]
 assert len(active) == 12
 for page in ['home', 'projects', 'resume', '404']:

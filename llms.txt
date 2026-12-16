@@ -4,13 +4,13 @@ Lester Ivan Dalaguit is a full-stack web developer in Davao City, Philippines wi
 
 ## Canonical URL
 
-https://www.levanrd.com/
+https://levanrd.vercel.app/
 
 ## Portfolio Pages
 
-- Home: https://www.levanrd.com/
-- Projects: https://www.levanrd.com/projects/
-- Resume: https://www.levanrd.com/resume/
+- Home: https://levanrd.vercel.app/
+- Projects: https://levanrd.vercel.app/projects/
+- Resume: https://levanrd.vercel.app/resume/
 
 ## Primary Profile
 
@@ -39,7 +39,7 @@ https://www.levanrd.com/
 
 ## Website Templates
 
-All website samples are showcased on the Projects page: https://www.levanrd.com/projects/
+All website samples are showcased on the Projects page: https://levanrd.vercel.app/projects/
 
 - Jerezee Construction: construction company website template available for purchase and customization.
 - Tridel Construction: construction company website template available for purchase and customization.

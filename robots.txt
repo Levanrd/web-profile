@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.levanrd.com/sitemap.xml
+Sitemap: https://levanrd.vercel.app/sitemap.xml
